@@ -1,0 +1,21 @@
+{
+  "name": "educational-app",
+  "version": "1.0.0",
+  "description": "Веб-приложение учебные предметы с каруселью",
+  "keywords": [
+    "javascript",
+    "web-app",
+    "учебные",
+    "предметы"
+  ],
+  "license": "ISC",
+  "author": "Леонтьева Вера",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
